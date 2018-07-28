@@ -4,6 +4,6 @@ Unlike android, where APK files can directly be downloaded using the mobile brow
 
 There are ways to make a local server use HTTPs, almost all of them are tedious to set up, and the certificates served have to be manually trusted by each client connecting to them.
 
-That's why Librarian uses ngrok to tunnel it webserver over HTTPs (or it's manifest server in private web mode).
+That's why Librarian uses ngrok to tunnel it's webserver over HTTPs (or it's manifest server in private web mode).
 
-If you're worried about people gaining access to your builds / information over the internet, you can always run Librarian in private mode, where *only a separate manifest server* is tunnelled using ngrok, and your build assets are still completely local and accessible only on the local network.
+If you're worried about people gaining access to your builds / information over the internet, you can always run Librarian in private mode, where **only a separate manifest server** is tunnelled using ngrok, and your build assets are still completely local and accessible only on the local network.
