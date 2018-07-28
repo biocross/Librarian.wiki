@@ -1,0 +1,3 @@
+You can run Librarian completely on your local network, with it being completely in-accessible over the internet, but the problem is installing iOS builds.
+
+Unlike android, where APK files can directly be downloaded using the mobile browser and installed, iOS requires IPA files to be served using a `manifest.plist` file. The tricky part, however, is that this manifest file needs to be served over HTTPS, otherwise the system refuses to install the build.
